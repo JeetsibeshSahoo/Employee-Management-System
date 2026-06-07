@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+  color: #fff;
+}
+
+body {
+  background-color: #111;
+}
+
+/* input,textarea {
+  background-color: #fff;
+  color: black
+} */
+
+/* #taskNumbers::-webkit-scrollbar {
+  display: none;
+} */
+
+#tasklist::-webkit-scrollbar,#taskNumbers::-webkit-scrollbar {
+  display: none;
+}
+}
